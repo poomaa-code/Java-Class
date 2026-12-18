@@ -1,0 +1,244 @@
+Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        int c=sc.nextInt();
+        int d=sc.nextInt();
+        int big=((a>b)&&(a>c))?()
+
+
+
+
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        if(n%5==0){
+            System.out.print("Hello ");
+        }
+        if(n%3==0 ){
+            System.out.print("Hi");
+            
+        }
+       
+    }
+}
+ int a=sc.nextInt();
+        int b=sc.nextInt();
+        int c=sc.nextInt();
+        int d=sc.nextInt();
+        int big=((a>b)&&(a>c))?(a>d)?a:((b>c)&&(b>d))?b:(c>d?c:d)
+                            System.out.println(big);
+
+
+INFINATY LOOP
+
+
+class Main {
+    public static void main(String[] args) {
+        int i=1;
+        while(i!=0){
+        i++;
+        System.out.println(i);
+    }
+        
+    }
+
+WHILE WITH DO..WHILE
+
+// Online Java Compiler (Editor)
+// Write and run Java online using this editor.
+
+class Main {
+    public static void main(String[] args) {
+        int i=0;
+        while(i<8){
+            do{
+                i++;
+                if(i==3)
+                    break;
+                System.out.println(i);
+                
+            }while(i<5);
+       
+        
+    }
+        
+    }
+} 
+output
+1
+2
+4
+5
+6
+7
+8
+
+
+
+Problem Statement:
+
+A research laboratory named Quantum Labs is developing a numerical verification system for its experimental equipment. Every machine receives a unique identification number, and the laboratory believes that certain numbers possess a special mathematical property.
+
+The verification system first calculates the square of the entered number. It then separates the squared result into two portions. The right-hand portion must contain the same number of digits as the original number, while the remaining digits form the left-hand portion.
+
+The system adds these two portions together. If the resulting value matches the original identification number, the equipment is classified as successfully verified.
+
+The laboratory scientist, Dr. Evelyn, asks a software engineer named Martin to implement this verification mechanism.
+
+Given a number, determine whether it satisfies the laboratory's mathematical verification rule.
+
+Sample Input 1:
+
+45
+
+Sample Output 1:
+
+Verified
+
+Sample Input 2:
+
+55
+
+Sample Output 2:
+
+Verified
+
+Sample Input 3:
+
+23
+
+Sample Output 3:
+
+Not Verified
+
+Constraints:
+
+1 ≤ N ≤ 100000
+
+Do not convert numbers into strings.
+
+Use mathematical operations to separate the squared value.
+
+Handle different digit lengths.
+
+
+
+
+
+// Online Java Compiler (Editor)
+// Write and run Java online using this editor.
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner s=new Scanner(System.in);
+        int i=s.nextInt();
+        int a=i*i;
+        int d=1,cp=i;
+        while(i>0){
+            d=d*10;
+            i=i/10;
+        }
+        int l=a%d;
+        int r=a/d;
+        int v=r+l;
+        if(v==cp){
+            System.out.println("Verified");
+        }
+        else
+        {
+            System.out.println("Not Verified");
+        }
+        
+            
+        
+        
+
+        
+       
+        
+    
+        
+    }
+}
+
+
+
+
+
+
+output
+
+
+45
+Verified
+
+
+
+
+The Endless Energy Machine
+
+Problem Statement:
+
+Dr. Vikram and his research assistants, Elena and Joshua, are developing an experimental machine that transforms numerical energy codes. Whenever a number is supplied to the machine, it separates the individual digits, calculates the square of each digit, and combines the results by adding them together. The newly generated value is then supplied back into the machine, and the same transformation continues repeatedly.
+
+During their experiments, Elena discovers that certain energy codes eventually produce the value 1, while others repeatedly generate the same sequence of values without ever reaching 1. The research team considers a machine stable only when its energy code eventually reaches 1. Joshua is assigned to develop a program that determines whether a given energy code leads to a stable condition or becomes trapped in an endless cycle.
+
+Help Joshua develop a Java program that displays Stable if the transformation eventually reaches 1; otherwise, display Unstable.
+
+Sample Input
+
+Sample Output
+
+19
+
+Stable
+
+2
+
+Unstable
+
+7
+
+Stable
+
+program:
+
+// Online Java Compiler (Editor)
+// Write and run Java online using this editor.
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner s=new Scanner(System.in);
+        int a=s.nextInt();
+        
+        while(a>9){
+            int sum=0;
+            while(a>0){
+                sum=sum+(a%10)*(a%10);
+                a=a/10;
+            }
+            a=sum;
+     
+        }
+       if(a==1 || a==7)
+           System.out.println("Stable");
+       
+        else
+           System.out.println("not stable");
+        
+        
+            
+        
+        
+
+        
+       
+        
+    
+        
+    }
+}
+(output verified)
